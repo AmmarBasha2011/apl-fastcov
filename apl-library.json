@@ -1,0 +1,20 @@
+{
+  "name": "fastcov",
+  "package": "fastcov",
+  "version": "1.0.0",
+  "title": "مكتبة fastcov — مكتبة fastcov للغة APL للغة APL",
+  "description": "مكتبة fastcov للغة APL. كلمات عربية للغة APL تلف حزمة fastcov.",
+  "entry": "fastcov_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fastcov"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fastcov"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fastcov"
+}
