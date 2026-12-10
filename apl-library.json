@@ -3,7 +3,7 @@
  "package": "fastcov",
  "version": "1.0.0",
  "title": "مكتبة fastcov للغة APL",
- "description": "مكتبة fastcov للغة APL. كلمات عربية للغة APL تلف حزمة fastcov.",
+ "description": "تسريع قياس تغطية الكود بـ gcov بأسماء عربية: دمج النتائج واستبعاد الملفات.",
  "entry": "fastcov_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
